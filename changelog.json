@@ -1,6 +1,19 @@
 {
-  "latest": "1.21.1",
+  "latest": "1.22.0",
   "releases": [
+    {
+      "version": "1.22.0",
+      "title": "Versão 1.22.0",
+      "items": [
+        "Observações (férias, afastamento, licença e atestado) com foto do documento e conferência pelo portal.",
+        "Descansos entre as aulas na Agenda.",
+        "Check-out obrigatório e lembretes de check-in e check-out.",
+        "Nova tela de Advertências no menu.",
+        "Chamadas salvas sem conexão aparecem concluídas na Agenda.",
+        "Renomear um aluno na chamada atualiza as chamadas do mês.",
+        "Melhorias de estabilidade."
+      ]
+    },
     {
       "version": "1.21.1",
       "title": "Versão 1.21.1",

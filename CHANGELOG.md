@@ -2,6 +2,16 @@
 
 <!-- Gerado automaticamente a partir do CHANGELOG.md do aplicativo. Não edite à mão. -->
 
+## Versão 1.22.0
+
+- Observações (férias, afastamento, licença e atestado) com foto do documento e conferência pelo portal.
+- Descansos entre as aulas na Agenda.
+- Check-out obrigatório e lembretes de check-in e check-out.
+- Nova tela de Advertências no menu.
+- Chamadas salvas sem conexão aparecem concluídas na Agenda.
+- Renomear um aluno na chamada atualiza as chamadas do mês.
+- Melhorias de estabilidade.
+
 ## Versão 1.21.1
 
 - Várias fotos por aula, com galeria para ver, adicionar e excluir.
