@@ -2,6 +2,13 @@
 
 <!-- Gerado automaticamente a partir do CHANGELOG.md do aplicativo. Não edite à mão. -->
 
+## Versão 1.22.1
+
+- Comentários em chamadas numéricas salvam a chamada corretamente.
+- A edição de chamada abre mais rápido e sempre com a versão mais recente salva no aparelho, mesmo sem conexão.
+- Correções na edição de chamadas.
+- Melhorias de estabilidade.
+
 ## Versão 1.22.0
 
 - Observações (férias, afastamento, licença e atestado) com foto do documento e conferência pelo portal.

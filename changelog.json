@@ -1,6 +1,16 @@
 {
-  "latest": "1.22.0",
+  "latest": "1.22.1",
   "releases": [
+    {
+      "version": "1.22.1",
+      "title": "Versão 1.22.1",
+      "items": [
+        "Comentários em chamadas numéricas salvam a chamada corretamente.",
+        "A edição de chamada abre mais rápido e sempre com a versão mais recente salva no aparelho, mesmo sem conexão.",
+        "Correções na edição de chamadas.",
+        "Melhorias de estabilidade."
+      ]
+    },
     {
       "version": "1.22.0",
       "title": "Versão 1.22.0",
