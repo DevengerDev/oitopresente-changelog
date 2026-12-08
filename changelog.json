@@ -1,6 +1,15 @@
 {
-  "latest": "1.22.1",
+  "latest": "1.22.3",
   "releases": [
+    {
+      "version": "1.22.3",
+      "title": "Versão 1.22.3",
+      "items": [
+        "Android: o app não pede mais login toda vez que é aberto depois de restaurar um backup ou trocar de celular.",
+        "A substituição de empresa avisa quando não há sessões para adicionar.",
+        "Melhorias de estabilidade."
+      ]
+    },
     {
       "version": "1.22.1",
       "title": "Versão 1.22.1",

@@ -2,6 +2,12 @@
 
 <!-- Gerado automaticamente a partir do CHANGELOG.md do aplicativo. Não edite à mão. -->
 
+## Versão 1.22.3
+
+- Android: o app não pede mais login toda vez que é aberto depois de restaurar um backup ou trocar de celular.
+- A substituição de empresa avisa quando não há sessões para adicionar.
+- Melhorias de estabilidade.
+
 ## Versão 1.22.1
 
 - Comentários em chamadas numéricas salvam a chamada corretamente.
