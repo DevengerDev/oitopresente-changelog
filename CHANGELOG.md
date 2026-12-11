@@ -2,11 +2,25 @@
 
 <!-- Gerado automaticamente a partir do CHANGELOG.md do aplicativo. Não edite à mão. -->
 
+## Versão 1.22.4
+
+- Chamada numérica: os campos obrigatórios seguem a configuração do portal.
+- A chamada numérica fica parcial até os dois números serem preenchidos.
+- A foto da aula e o comentário concluem corretamente a chamada numérica.
+- A substituição de empresa não repete horários semanais já na agenda.
+- Departamentos mesclados mostram quais departamentos reúnem.
+- Exercícios com descrição, duração opcional e a ordem do portal.
+- Melhorias de estabilidade.
+
 ## Versão 1.22.3
 
-- Android: o app não pede mais login toda vez que é aberto depois de restaurar um backup ou trocar de celular.
+- Android: correção de persistência de login.
 - A substituição de empresa avisa quando não há sessões para adicionar.
 - Melhorias de estabilidade.
+
+## Versão 1.22.2
+
+- Atualização de conteúdos das lojas.
 
 ## Versão 1.22.1
 

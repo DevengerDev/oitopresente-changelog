@@ -1,13 +1,33 @@
 {
-  "latest": "1.22.3",
+  "latest": "1.22.4",
   "releases": [
+    {
+      "version": "1.22.4",
+      "title": "Versão 1.22.4",
+      "items": [
+        "Chamada numérica: os campos obrigatórios seguem a configuração do portal.",
+        "A chamada numérica fica parcial até os dois números serem preenchidos.",
+        "A foto da aula e o comentário concluem corretamente a chamada numérica.",
+        "A substituição de empresa não repete horários semanais já na agenda.",
+        "Departamentos mesclados mostram quais departamentos reúnem.",
+        "Exercícios com descrição, duração opcional e a ordem do portal.",
+        "Melhorias de estabilidade."
+      ]
+    },
     {
       "version": "1.22.3",
       "title": "Versão 1.22.3",
       "items": [
-        "Android: o app não pede mais login toda vez que é aberto depois de restaurar um backup ou trocar de celular.",
+        "Android: correção de persistência de login.",
         "A substituição de empresa avisa quando não há sessões para adicionar.",
         "Melhorias de estabilidade."
+      ]
+    },
+    {
+      "version": "1.22.2",
+      "title": "Versão 1.22.2",
+      "items": [
+        "Atualização de conteúdos das lojas."
       ]
     },
     {
